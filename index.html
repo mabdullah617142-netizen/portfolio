@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#8b1e3f">
+    <title>Tahir Fruit Chart | Chacha Samosa Wala</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fffaf4;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .deal-track {
+            display: flex;
+            width: max-content;
+            animation: ticker 22s linear infinite;
+        }
+
+        @keyframes ticker {
+            from {
+                transform: translateX(-50%);
+            }
+
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        .float {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(-2deg);
+            }
+
+            50% {
+                transform: translateY(-12px) rotate(2deg);
+            }
+        }
+
+        .food-card {
+            transform-style: preserve-3d;
+            transition: transform .35s, box-shadow .35s;
+        }
+
+        .food-card:hover {
+            transform: perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-7px);
+            box-shadow: 0 22px 45px #5b26301c;
+        }
+
+        .food-img {
+            transition: transform .5s;
+        }
+
+        .food-card:hover .food-img {
+            transform: scale(1.07);
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, .82);
+            backdrop-filter: blur(12px);
+        }
+
+        .hero-pattern {
+            background-image: radial-gradient(#ffffff20 1px, transparent 1px);
+            background-size: 22px 22px;
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: #9ca3af;
+        }
+
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 64px;
+            height: 4px;
+            border-radius: 8px;
+            background: #f59e0b;
+            margin: 10px auto 0;
+        }
+
+        .cart-panel {
+            box-shadow: 0 12px 40px #4b1b251c;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="text-slate-800">
+    <div class="bg-[#64152e] text-white text-xs sm:text-sm py-2 text-center px-3">
+        <span class="font-semibold">Fresh taste • Family deals • Home delivery across Faisalabad</span>
+    </div>
+
+    <header class="sticky top-0 z-50 glass border-b border-rose-100">
+        <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <a href="#home" class="flex items-center gap-2 min-w-0">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrsr_Yo08KBLZJrhtwI0PNW4piqX7xtJ9mMZFTmZodUw&s"
+                    class="w-14 h-16 rounded-2xl obgect-cover bg-white">
+                <div class="min-w-0">
+                    <div class="font-extrabold text-rose-900 leading-tight text-sm sm:text-base">Tahir Fruit Chart
+                    </div>
+                    <div class="text-[10px] sm:text-xs text-orange-700 font-semibold">Chacha Samosa Wala</div>
+                </div>
+            </a>
+            <div class="hidden lg:flex items-center gap-6 text-sm font-semibold">
+                <a class="hover:text-rose-700" href="#home">Home</a>
+                <a class="hover:text-rose-700" href="#menu">Our Menu</a>
+                <a class="hover:text-rose-700" href="#order">Order Online</a>
+                <a class="hover:text-rose-700" href="#location">Location</a>
+                <a class="hover:text-rose-700" href="#reviews">Reviews</a>
+            </div>
+            <a href="https://wa.me/923002921300"
+                class="shrink-0 bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold px-3 sm:px-5 py-3 rounded-full shadow-md">WhatsApp
+                Order</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section <section class="relative overflow-hidden bg-red-800">
+            <div class="absolute -top-20 -right-20 w-72 h-72 bg-orange-300/20 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-24 -left-16 w-72 h-72 bg-pink-300/20 rounded-full blur-3xl"></div>
+            <div class="max-w-7xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center relative">
+                <div>
+                    <div
+                        class="inline-flex items-center gap-2 bg-white/15 border border-white/25 rounded-full px-4 py-2 text-xs sm:text-sm font-semibold mb-5">
+                        🤞<b>Special December offers </b></div>
+                    <h1 class="font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-tight">Tahir Fruit <span
+                            class="text-amber-300">Chart</span></h1>
+                    <p class="text-xl sm:text-2xl font-bold mt-2 text-amber-100">Chacha Samosa Wala 😍</p>
+                    <p class="mt-5 text-white/90 max-w-lg leading-7">Enjoy delicious fruit chaat, creamy chaat,
+                        crispy chicken samosas, dahi bhallay and more. Fresh taste for every family!</p>
+                    <div class="flex flex-wrap gap-3 mt-8">
+                        <a href="#menu"
+                            class="bg-amber-300 text-rose-950 font-extrabold px-6 py-3 rounded-full shadow-lg hover:-translate-y-1 transition">Explore
+                            Menu ↓</a>
+                        <a href="https://wa.me/923002921300"
+                            class="border border-white/60 bg-yellow-600 hover:bg-white/10 px-6 py-3 rounded-full font-bold transition">Order
+                            on WhatsApp</a>
+                    </div>
+                    <p class="mt-5 text-sm text-white/80">📍 Block E, Gulam Muhammadabad, Faisalabad 38000</p>
+                </div>
+                <div class="relative flex justify-center items-center min-h-[270px]">
+                    <div class="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full border border-white/25"></div>
+                    <div
+                        class="absolute w-52 h-52 sm:w-64 sm:h-64 rounded-full border border-dashed border-amber-200/50">
+                    </div>
+                    <div
+                        class="float relative w-64 h-64 sm:w-80 sm:h-80 rounded-[2.5rem] overflow-hidden border-8 border-white/20 shadow-2xl rotate-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmNYZpxk9V_h5H9sHCgZ2Vd_BOdgO9SPslICYTSaJRNw&s=10alt"="Colorful fresh fruit and chaat food"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div
+                        class="absolute bottom-2 left-0 sm:left-4 bg-white text-rose-900 rounded-2xl px-4 py-3 shadow-xl -rotate-3">
+                        <div class="font-extrabold text-lg">Fresh & Tasty</div>
+                        <div class="text-xs">Made with care 😋</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="bg-amber-300 text-rose-950 overflow-hidden py-3 font-extrabold">
+            <div class="deal-track">
+                <div class="flex gap-12 pr-12 whitespace-nowrap"><span>✨ DECEMBER DEALS ✨</span><span>🍓 Family
+                        Fruit Chart 🍇Box Rs. 700</span><span>🥣 Cream Chart Family Box Rs. 1,000</span><span>🥟
+                        Chicken Samosa Rs. 150</span><span>✨ DECEMBER DEALS ✨</span><span>🍓 Family Fruit Chart Box
+                        Rs. 700</span><span>🥣 Cream Chart Family Box Rs. 1,000</span><span>🥟 Chicken Samosa Rs.
+                        150</span></div>
+            </div>
+        </div>
+
+        <section class="max-w-7xl mx-auto px-4 py-14">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="rounded-2xl p-5 text-center shadow-sm border border-orange-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcfUwVlnRSH5a3OzFdRg0BzLZ7Uc93B0zh7LexVSdQQw&s=10"
+                        class="w-full h-72 rounded-object-cover mx-auto">
+                    <div class="font-bold mt-2">Fresh Chart</div>
+                    <p class="text-xs text-slate-500 mt-1">Full of flavour</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 text-center shadow-sm border border-orange-100">
+                    <img src="data:image/webp;base64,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"
+                        class="w-full h-72 rounded-xl object-cover mx-auo">
+                    <div class="font-bold mt-2">Crispy Samosa</div>
+                    <p class="text-xs text-slate-500 mt-1">Hot & delicious</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 text-center shadow-sm border border-orange-100">
+                    <img src="data:image/jpeg;base64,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"
+                        class="w-full h- rounded-xl object-cover mx-auto">
+                    <div class="font-bold mt-2">Delivery</div>
+                    <p class="text-xs text-slate-500 mt-1">Across Faisalabad</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 text-center shadow-sm border border-orange-100">
+                    <img src="data:image/jpeg;base64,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"
+                        class="w-full h-40 rounded-xl object-cover mx-auto">
+                    <div class="font-bold mt-2">Easy Payment</div>
+                    <p class="text-xs text-slate-500 mt-1">JazzCash / Easypaisa</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="bg-[#fff3e8] py-16">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-12">
+                    <p class="text-orange-700 font-bold text-sm tracking-widest">MADE FRESH • SERVED WITH LOVE</p>
+                    <h2 class="section-title text-3xl sm:text-4xl font-extrabold text-rose-950 mt-2">Explore Our
+                        Menu</h2>
+                    <p class="text-slate-500 mt-4">Choose your favourite items and add them to your order.</p>
+                </div>
+                <div id="menu-sections" class="space-y-12"></div>
+            </div>
+        </section>
+
+        <section id="order" class="py-16 max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-[1.1fr_.9fr] gap-8 items-start">
+                <div>
+                    <p class="text-orange-700 font-bold text-sm tracking-widest">QUICK & EASY</p>
+                    <h2 class="text-3xl font-extrabold text-rose-950 mt-2">Place Your Order</h2>
+                    <p class="text-slate-600 mt-3 leading-7">Add items from the menu. Your bill will update
+                        automatically. Then send your order directly to our WhatsApp.</p>
+                    <div class="mt-6 bg-rose-50 rounded-3xl p-6 border border-rose-100">
+                        <h3 class="font-extrabold text-rose-950 text-xl">Payment Options</h3>
+                        <p class="mt-3 text-slate-700">JazzCash / Easypaisa / Online transfer</p>
+                        <div class="mt-3 bg-white rounded-xl p-4 flex items-center justify-between gap-3">
+                            <div>
+                                <div class="text-xs text-slate-500">Payment / WhatsApp number</div>
+                                <div class="font-extrabold text-lg">0300 2921300</div>
+                            </div><button onclick="copyNumber()"
+                                class="text-sm bg-rose-800 text-white px-4 py-2 rounded-full">Copy</button>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-3">Please confirm payment details with the shop before
+                            transferring money.</p>
+                    </div>
+                    <div class="mt-6 rounded-3xl overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=85"
+                            alt="Freshly prepared crispy snacks" class="w-full h-56 object-cover">
+                    </div>
+                </div>
+                <div class="cart-panel bg-white rounded-3xl p-6 border border-orange-100 sticky top-24">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-2xl font-extrabold text-rose-950">Your Cart 🛒</h3><button onclick="clearCart()"
+                            class="text-xs text-rose-700 font-bold">Clear all</button>
+                    </div>
+                    <div id="cart-items" class="mt-5 space-y-3">
+                        <p class="text-slate-400 text-sm text-center py-8">Your cart is empty. Add something tasty!
+                        </p>
+                    </div>
+                    <div class="border-t border-dashed mt-5 pt-4">
+                        <div class="flex justify-between font-extrabold text-lg"><span>Estimated Total</span><span
+                                id="cart-total">Rs. 0</span></div>
+                        <p id="unknown-note" class="text-xs text-orange-700 mt-2 hidden">Some selected items have
+                            prices to be confirmed by the shop on WhatsApp.</p>
+                    </div>
+                    <div class="mt-5 space-y-3">
+                        <input id="customer-name"
+                            class="w-full border border-slate-200 rounded-xl px-4 py-3 outline-none focus:border-rose-500"
+                            placeholder="Your name">
+                        <input id="customer-address"
+                            class="w-full border border-slate-200 rounded-xl px-4 py-3 outline-none focus:border-rose-500"
+                            placeholder="Delivery address / area">
+                        <textarea id="order-note" rows="2"
+                            class="w-full border border-slate-200 rounded-xl px-4 py-3 outline-none focus:border-rose-500"
+                            placeholder="Extra instructions (optional)"></textarea>
+                        <button onclick="sendOrder()"
+                            class="w-full bg-green-600 hover:bg-green-700 text-white font-extrabold py-4 rounded-xl shadow-lg transition">Send
+                            Order on WhatsApp</button>
+                        <p class="text-[11px] text-center text-slate-400">Order will open in WhatsApp for your
+                            confirmation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-to-r from-rose-900 to-orange-700 text-white py-14">
+            <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <p class="text-amber-300 font-bold tracking-widest text-sm">DELIVERY AVAILABLE</p>
+                    <h2 class="text-3xl font-extrabold mt-2">Enjoy at Home!</h2>
+                    <p class="text-white/80 mt-3 leading-7">Foodpanda service and private riders are available.
+                        Delivery coverage and charges can be confirmed on WhatsApp.</p>
+                </div>
+                <div class="flex flex-wrap md:justify-end gap-3">
+                    <a href="https://www.foodpanda.pk/" target="_blank" rel="noopener"
+                        class="bg-white text-rose-900 rounded-2xl px-5 py-4 font-extrabold flex items-center gap-2">🛵
+                        <img Foodpanda</a>
+                        <a href="https://wa.me/923002921300"
+                            class="bg-green-500 hover:bg-green-600 rounded-2xl px-5 py-4 font-extrabold">Private Rider /
+                            WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="py-16 max-w-7xl mx-auto px-4">
+            <div class="text-center mb-8">
+                <p class="text-orange-700 font-bold text-sm tracking-widest">COME VISIT US</p>
+                <h2 class="section-title text-3xl font-extrabold text-rose-950 mt-2">Find Our Shop</h2>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-7 items-stretch">
+                <div class="rounded-3xl overflow-hidden min-h-[330px] border border-orange-100 shadow-lg">
+                    <iframe title="Tahir Fruit Chart location map" class="w-full h-full min-h-[330px]" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Tahir%20Fruit%20Chart%20Gulammuhammadabad%20Faisalabad&output=embed"></iframe>
+                </div>
+                <div class="bg-white rounded-3xl p-7 border border-orange-100 shadow-sm flex flex-col justify-center">
+                    <h3 class="text-2xl font-extrabold text-rose-950">Tahir Fruit Chart</h3>
+                    <p class="text-orange-700 font-semibold mt-1">Chacha Samosa Wala</p>
+                    <div class="mt-6 space-y-4 text-slate-600">
+                        <p>📍 <strong>Address:</strong><br>Block E, Gulam Muhammadabad, Faisalabad 38000, Pakistan
+                        </p>
+                        <p>📞 <strong>Phone / WhatsApp:</strong><br><a class="text-green-700 font-bold"
+                                href="https://wa.me/923002921300">0300 2921300</a></p>
+                        <p>🕒 <strong>Opening hours:</strong><br>Please contact the shop to confirm today's timings.
+                        </p>
+                    </div>
+                    <a class="mt-7 text-center bg-rose-800 hover:bg-rose-900 text-white font-bold rounded-xl py-4"
+                        href="https://maps.app.goo.gl/Qbd9jj21Fr3zLSdU8?g_st=awb" target="_blank" rel="noopener">Open
+                        Shop Location in Google Maps ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="bg-[#fff3e8] py-16">
+            <div class="max-w-5xl mx-auto px-4 text-center">
+                <div class="text-4xl">⭐ ⭐ ⭐ ⭐ ⭐</div>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-4">Customer Reviews</h2>
+                <p class="text-slate-600 mt-3 max-w-2xl mx-auto">Read the latest customer feedback and ratings on
+                    our Google Maps business listing.</p>
+                <a href="https://maps.app.goo.gl/Qbd9jj21Fr3zLSdU8?g_st=awb" target="_blank" rel="noopener"
+                    class="inline-block mt-6 bg-white border border-orange-200 text-rose-900 font-extrabold rounded-full px-7 py-4 shadow-sm hover:-translate-y-1 transition">Read
+                    Google Reviews ↗</a>
+                <p class="text-xs text-slate-500 mt-4">Google reviews are linked directly; individual review text is
+                    not copied or displayed here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#3f1021] text-white pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+            <div>
+                <div class="font-extrabold text-2xl">🍓 Tahir Fruit Chart</div>
+                <p class="text-amber-200 font-semibold mt-1">Chacha Samosa Wala</p>
+                <p class="text-white/65 text-sm mt-4 leading-6">Fresh chaat, crispy snacks and family deals in Gulam
+                    Muhammadabad, Faisalabad.</p>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg">Quick Links</h3>
+                <div class="grid grid-cols-2 gap-3 text-sm text-white/75 mt-4"><a href="#menu">Our Menu</a><a
+                        href="#order">Order Online</a><a href="#location">Shop Location</a><a href="#reviews">Google
+                        Reviews</a></div>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg">Contact Us</h3>
+                <p class="text-sm text-white/75 mt-4">Block E, Gulam Muhammadabad, Faisalabad</p><a
+                    href="https://wa.me/923002921300" class="inline-block mt-3 text-green-300 font-bold">WhatsApp:
+                    0300 2921300</a>
+                <p class="text-xs text-white/50 mt-3">Instagram / Facebook / TikTok profile links can be added when
+                    supplied.</p>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 border-t border-white/10 mt-10 pt-5 flex flex-col sm:flex-row justify-between gap-2 text-xs text-white/50">
+            <span>© <span id="year"></span> Tahir Fruit Chart. All rights reserved.</span><span>Website developed by
+                <strong class="text-amber-300">Abdullah ❤️</strong></span>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923002921300" aria-label="Chat on WhatsApp"
+        class="fixed bottom-5 right-5 z-40 bg-green-600 text-white w-14 h-14 rounded-full grid place-items-center text-2xl shadow-2xl hover:scale-110 transition">☏</a>
+
+    <script>
+        const sections = [
+            {
+                title: "A) Fruit Chaat", emoji: "🍓", items: [
+                    ["Dry Fruit Chart Family Box", 700, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJu4lkEAGhR3VyKbG6ENCVPn80LXZ0OeBLlM6xMSqL7Q&s=10"],
+                    ["Dry Fruit Chart Full Plate", 350, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg4UiSLchKPaXVP-kZD9ZBf1B4jtNEBG64OUGr4dw3oQ&s=10"],
+                    ["Dry Fruit Chart Half Plate", 270, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcfUwVlnRSH5a3OzFdRg0BzLZ7Uc93B0zh7LexVSdQQw&s=10"]
+                ]
+            },
+            {
+                title: "B) Cream Chaat", emoji: "🥣", items: [
+                    ["Dry Cream Chaat Family Box", 1000, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AiXuxCA7pPPPM8PmIYHzpkixHnna08rHBY4EmK097Q&s=10"],
+                    ["Dry Cream Chaat Full Plate", 500, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbiIJECq_TIEHVHjgk4eYp_eixDBDGZR4e5anMUNlK7Q&s=10"],
+                    ["Dry Cream Chaat Half Plate", 350, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVDTeUwzfbZDW9RTRaby9w5IdjMat7O5JKJ_jW0JuR6Q&s=10"]
+                ]
+            },
+            {
+                title: "C) Samosa Specials", emoji: "🥟", items: [
+                    ["Chicken Samosa", 150, "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"],
+                    ["Chicken Samosa Chaat", 250, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtj4msnwfpns84MzoGxaFs2teTpAgZRBVzCdW7CmYTdQ&s=10"],
+                    ["Chicken Samosa Dahi Bhalla Chaat", 250, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGgxXxOpP_SRrNTElA1E9Q6kNhyaC1Vskxty3Xvoh-vw&s=10"],
+                    ["Chicken Samosa Dry Fruit Chaat", 350, "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"]
+                ]
+            },
+            {
+                title: "D) Snacks & More", emoji: "🍟", items: [
+                    ["Dahi Bhalla Plate", 180, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSRjW6FeVKRnWr6nk1u1M-U5ybdzyhcyRvt3Qn1ZFSwQ&s=10"],
+                    ["Fries (250 g)", 150, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX6F-5hulILYwE4O6bqEy5QTbDUfrBS0p99hNZbROQ6w&s=10"],
+                    ["Pakora (250 g)", 150, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgVAtMppTsLTsiVM3Hl-OznhgrPCXpfXBUQlP95SMwzw&s=10"],
+                    ["Fry Naan", 200, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa-eGzyg78jjYJ3pr_wZGaupRk8uClXz7NeBH1qxBueg&s=10"]
+                ]
+            },
+            {
+                title: "E) Drinks & Tea", emoji: "☕", items: [
+                    ["Tea", null, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQurWV76UEwXwJjSXhvCFHgwxQkWIoapJVOF_mUMUHbMw&s=10"],
+                    ["Cold Drink / Cola", null, "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfI472a_AMuNOVfgx9d05gbXLC4KktqaFCt4g5rnhAA&s=10"],
+                ]
+            }
+        ];
+        const cart = {};
+        const menuRoot = document.getElementById("menu-sections");
+        sections.forEach((section, si) => {
+            const wrapper = document.createElement("div");
+            wrapper.innerHTML = `<div class="flex items-center gap-3 mb-5"><span class="text-3xl">${section.emoji}</span><h3 class="text-2xl font-extrabold text-rose-950">${section.title}</h3></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">${section.items.map((item, ii) => {
+                const id = `${si}-${ii}`;
+                const priceText = item[1] === null ? "Price on request" : `Rs. ${item[1].toLocaleString("en-PK")}`;
+                return `<article class="food-card bg-white rounded-3xl overflow-hidden border border-orange-100 shadow-sm"><div class="h-44 overflow-hidden bg-orange-50"><img class="food-img w-full h-full object-cover" src="${item[2]}" alt="${item[0]}" loading="lazy" onerror="this.src='https://placehold.co/700x450/fff1e6/8b1e3f?text=Food+Photo'"></div><div class="p-5"><h4 class="font-extrabold text-slate-800 min-h-12">${item[0]}</h4><div class="flex justify-between items-center gap-2 mt-3"><span class="font-extrabold text-rose-800">${priceText}</span><button onclick="addToCart('${id}')" class="bg-rose-800 hover:bg-rose-900 text-white text-xs font-bold px-4 py-2.5 rounded-full">+ Add</button></div></div></article>`;
+            }).join("")}</div>`;
+            menuRoot.appendChild(wrapper);
+        });
+
+        function getItem(id) {
+            const [si, ii] = id.split("-").map(Number);
+            return sections[si].items[ii];
+        }
+        function addToCart(id) {
+            cart[id] = (cart[id] || 0) + 1;
+            renderCart();
+        }
+        function changeQty(id, amount) {
+            cart[id] = (cart[id] || 0) + amount;
+            if (cart[id] <= 0) delete cart[id];
+            renderCart();
+        }
+        function clearCart() {
+            Object.keys(cart).forEach(k => delete cart[k]);
+            renderCart();
+        }
+        function renderCart() {
+            const root = document.getElementById("cart-items");
+            const ids = Object.keys(cart);
+            let total = 0, hasUnknown = false;
+            if (!ids.length) {
+                root.innerHTML = '<p class="text-slate-400 text-sm text-center py-8">Your cart is empty. Add something tasty!</p>';
+            } else {
+                root.innerHTML = ids.map(id => {
+                    const item = getItem(id), qty = cart[id];
+                    if (item[1] === null) hasUnknown = true; else total += item[1] * qty;
+                    return `<div class="flex justify-between gap-3 items-center border-b border-slate-100 pb-3"><div class="min-w-0"><div class="font-semibold text-sm">${item[0]}</div><div class="text-xs text-slate-500">${item[1] === null ? "Price to confirm" : `Rs. ${item[1]} × ${qty}`}</div></div><div class="flex items-center gap-2 shrink-0"><button onclick="changeQty('${id}',-1)" class="w-7 h-7 rounded-full bg-slate-100 font-bold">−</button><span class="text-sm font-bold">${qty}</span><button onclick="changeQty('${id}',1)" class="w-7 h-7 rounded-full bg-rose-100 text-rose-800 font-bold">+</button></div></div>`;
+                }).join("");
+            }
+            document.getElementById("cart-total").textContent = `Rs. ${total.toLocaleString("en-PK")}`;
+            document.getElementById("unknown-note").classList.toggle("hidden", !hasUnknown);
+        }
+        function sendOrder() {
+            const ids = Object.keys(cart);
+            if (!ids.length) { alert("Please add at least one item to your cart."); return; }
+            const name = document.getElementById("customer-name").value.trim();
+            const address = document.getElementById("customer-address").value.trim();
+            const note = document.getElementById("order-note").value.trim();
+            if (!name || !address) { alert("Please enter your name and delivery address."); return; }
+            let total = 0;
+            const lines = ids.map(id => {
+                const item = getItem(id);
+                if (item[1] !== null) total += item[1] * cart[id];
+                return `• ${item[0]} x ${cart[id]} — ${item[1] === null ? "Price confirmation required" : "Rs. " + (item[1] * cart[id])}`;
+            });
+            const message = `Assalam-o-Alaikum! I want to place an order from Tahir Fruit Chart (Chacha Samosa Wala).%0A%0AName: ${encodeURIComponent(name)}%0ADelivery address: ${encodeURIComponent(address)}%0A%0A${encodeURIComponent(lines.join("\n"))}%0A%0AEstimated priced items total: Rs. ${total}%0A${encodeURIComponent(note ? "Instructions: " + note : "")}%0APlease confirm availability, delivery charges and final bill.`;
+            window.open(`https://wa.me/923002921300?text=${message}`, "_blank");
+        }
+        function copyNumber() {
+            navigator.clipboard?.writeText("03002921300").then(() => alert("Number copied!")).catch(() => alert("WhatsApp number: 03002921300"));
+        }
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+</body>
+
+</html>
